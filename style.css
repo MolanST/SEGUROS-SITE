@@ -1,0 +1,211 @@
+:root {
+    --primary: #003366;    
+    --accent: #7cc0ee;     
+    --light-blue: #dbf2f8; 
+    --bg-body: #f0f7fd;
+    --hover-blue: #05abec;
+    --white: #ffffff;
+    --dark: #333;
+}
+
+body {
+    background-color: #f0f7fd;
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", sans-serif;
+    color: #333;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 30px; 
+    background-color: #dbf2f8;
+    border-bottom: 3px solid #003366;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-box {
+    display: flex;
+    align-items: center; 
+    gap: 12px;
+}
+
+.logo-img {
+    height: 55px; 
+    width: auto;
+}
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-principal {
+    color: #003366;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.logo-secundario {
+    color: #05abec;
+    font-size: 12px;
+    font-weight: bold;
+}
+.menu {
+    list-style: none; 
+    display: flex;
+    gap: 15px;
+    margin: 0;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #003366; 
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #05abec;
+}
+.sidebar-seguros {
+    width: 200px;
+    height: 140vh; 
+    position: absolute;
+    top: 80px; 
+    left: 0;
+    background-color: #ffffff;
+    border-right: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.sidebar-titulo {
+    color: #003366; 
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.lista-lateral {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-lateral li a {
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #555;
+    display: block;
+    transition: 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.lista-lateral li a:hover {
+    background-color: #eef7ff;
+    color: #05abec;
+    border-left: 4px solid #05abec;
+}
+
+.conteudo-principal {
+    margin-left: 220px; 
+    padding: 40px;
+}
+
+.sobre-empresa {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+.sobre-foto {
+    flex: 1;
+}
+
+.sobre-foto img{
+    width: 100%;
+    border-radius: 40px;
+    box-shadow: 8px 8px 8px var(--primary);
+}
+
+.sobre-texto { flex: 1.5; }
+.sobre-texto h1 { color: var(--primary); font-size: 2rem; margin-top: 0; }
+.sobre-texto p { line-height: 1.6; font-size: 1.1rem; color: #555; }
+
+.divisor {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin-bottom: 40px;
+}
+
+/* GRID (Quadradinhos/Cards) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.secao-seguro {
+    background: var(--white);
+    padding: 40px 20px;
+    border-radius: 15px;
+    border-bottom: 6px solid var(--primary);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.card-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.secao-seguro h2 {
+    color: var(--primary);
+    font-size: 1.4rem;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.secao-seguro p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    transition: 0.3s;
+}
+
+.secao-seguro:hover {
+    transform: translateY(-12px);
+    background-color: var(--primary);
+    border-bottom-color: var(--accent);
+    box-shadow: 0 15px 30px rgba(0, 51, 102, 0.3);
+}
+.secao-seguro:hover h2 { color: var(--accent); }
+.secao-seguro:hover p { color: var(--white); }
+
+@media (max-width: 900px) {
+    .sobre-empresa { flex-direction: column; text-align: center; }
+    .sidebar-seguros { display: none; }
+    .conteudo-principal { margin-left: 0; }
+}
+footer {
+    color: #abcef1;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    background: fixed;
+    background-color: #003366;
+}
+
